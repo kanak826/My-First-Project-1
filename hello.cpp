@@ -3,7 +3,7 @@ using namespace std;
 
 int main(){
 
-    cout<< "Welcome" <<endl;
+    cout<< "Welcome to my project" <<endl;
     
     return 0;
 }
